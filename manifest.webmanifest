@@ -1,0 +1,15 @@
+{
+  "name": "Rune English City",
+  "short_name": "Rune English",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141a26",
+  "theme_color": "#141a26",
+  "lang": "vi",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

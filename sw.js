@@ -1,5 +1,5 @@
 // Lưu trang để mở được khi không có mạng. BAN do tools\tao_ban_web.ps1 tự ghi.
-const BAN = 'rune-english-20261226-181536';
+const BAN = 'rune-english-20261226-191213';
 const TEP = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(BAN).then(c => c.addAll(TEP)).then(() => self.skipWaiting()));
